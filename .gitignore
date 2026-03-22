@@ -1,0 +1,9 @@
+.env
+.DS_Store
+Thumbs.db
+.codex/
+*.log
+node_modules/
+.npm-cache/
+output/
+tmp/

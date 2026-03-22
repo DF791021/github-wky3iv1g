@@ -1,0 +1,58 @@
+services:
+  - type: web
+    name: greenlite-cw-api-1
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: greenlite-cw-api-1-db
+          property: connectionString
+      - key: NODE_ENV
+        value: production
+      - key: COVERWHALE_USE_SAMPLE_RESPONSES
+        value: "false"
+      - key: FMCSA_USE_SAMPLE_RESPONSES
+        value: "false"
+      - key: MVRNOW_USE_SAMPLE_RESPONSES
+        value: "false"
+      - key: COVERWHALE_USERNAME
+        sync: false
+      - key: COVERWHALE_PASSWORD
+        sync: false
+      - key: FMCSA_WEB_KEY
+        sync: false
+      - key: MVRNOW_USERNAME
+        sync: false
+      - key: MVRNOW_ACCOUNT_CODE
+        sync: false
+      - key: MVRNOW_PASSWORD
+        sync: false
+      - key: MVRNOW_API_KEY
+        sync: false
+      - key: AGENCY_FIRST_NAME
+        sync: false
+      - key: AGENCY_LAST_NAME
+        sync: false
+      - key: AGENCY_PHONE
+        sync: false
+      - key: AGENCY_EMAIL
+        sync: false
+      - key: AGENCY_NAME
+        sync: false
+      - key: AGENCY_STREET
+        sync: false
+      - key: AGENCY_CITY
+        sync: false
+      - key: AGENCY_STATE
+        sync: false
+      - key: AGENCY_ZIP
+        sync: false
+
+databases:
+  - name: greenlite-cw-api-1-db
+    databaseName: greenlite_cw_api_1
+    plan: free

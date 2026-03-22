@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">GreenLite Risk Desk</title>
+  <desc id="desc">Angular black and gold brand mark for the browser app.</desc>
+  <rect width="512" height="512" fill="#050505" />
+  <rect x="30" y="30" width="452" height="452" fill="none" stroke="#d1b27a" stroke-width="12" />
+  <path d="M116 118h130v40H158v196h182v-72H220v-40h160v152H116z" fill="#f4f6f8" />
+  <path d="M266 118h130v40H308v196h88v40H266z" fill="#d1b27a" />
+  <path d="M98 414h316" stroke="#d1b27a" stroke-width="12" />
+</svg>

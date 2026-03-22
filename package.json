@@ -1,0 +1,32 @@
+{
+  "name": "greenlite-cw-api-1",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server.js",
+    "test": "node --test --test-isolation=none",
+    "playwright:intake": "node scripts/playwright/consumer-intake-workflow.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.58.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "volta": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.99.1",
+    "@vitejs/plugin-react": "^6.0.1",
+    "pg": "^8.20.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "vite": "^8.0.0"
+  }
+}
